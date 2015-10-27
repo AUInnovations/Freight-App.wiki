@@ -1,6 +1,6 @@
 # Manage Orders
 
-### This use case is used by all current actors.
+### Actors: All Actors
 
 * Create New Order
 * Edit Existing Order
