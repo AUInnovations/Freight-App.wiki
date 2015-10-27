@@ -11,3 +11,4 @@
 7.  If you see that site, then everything went well.  If there was an error somewhere along the way, make sure all your PATH variables are set for Ruby and the DevKit.  If you run into some other error, try to debug it or ask in the chat for help.
 
 ##MacOS
+Not needed since Vlad and Kon already have their environments setup.
