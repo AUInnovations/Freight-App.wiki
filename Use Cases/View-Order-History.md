@@ -4,6 +4,5 @@
 
 This allows customers to view previous orders.  
 
-Typical Flow - The user selects a completed order.  The information regarding the selected order is displayed.
-
+Typical Flow - The user selects a completed order.  The information regarding the selected order is displayed.  
 Alternate Flow - 
