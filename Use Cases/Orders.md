@@ -1,6 +1,6 @@
 # Manage Orders
 
-### Actors: All Actors
+### Actors: Broker, Vendor, Returning Customer
 
 * Create New Order
 * Edit Existing Order
