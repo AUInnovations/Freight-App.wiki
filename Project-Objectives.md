@@ -8,29 +8,29 @@
   3. Signup
   4. See Current and Previous Orders
   5. Make Offers / Book an Order
-Provide Paperwork
-Provide Lanes and/or Service Area.
-Repeating customers 
-Info stored: Contact info, if payment added, order history.
-Login
-Create an Order
-See Order Status
-Edit Their Information
-Request Cancellation / Hold
-View Order History, 
-OPTIONAL - Make a Payment.  
-Broker 
-Login
-Approve Orders
-Edit Orders
-multiple vehicles
-splitting order in several
-track order status
-View Vendor Routes On a Map
-Run Various Reports
-Import/Export Information
-Add Vendors
-Manage Accounts
-Rate Vendors
-View and Follow Up on Leads
-Create Quotes
+  6. Provide Paperwork
+  7. Provide Lanes and/or Service Area.
+3. Repeating customers 
+  1. Info stored: Contact info, if payment added, order history.
+  2. Login
+  3. Create an Order
+  4. See Order Status
+  5. Edit Their Information
+  6. Request Cancellation / Hold
+  7. View Order History, 
+  8. OPTIONAL - Make a Payment.  
+4. Broker 
+  1. Login
+  2. Approve Orders
+  3. Edit Orders
+  4. multiple vehicles
+  5. splitting order in several
+  6. track order status
+  7. View Vendor Routes On a Map
+  8. Run Various Reports
+  9. Import/Export Information
+  10. Add Vendors
+  11. Manage Accounts
+  12. Rate Vendors
+  13. View and Follow Up on Leads
+  14. Create Quotes
