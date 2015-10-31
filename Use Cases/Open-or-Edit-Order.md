@@ -8,7 +8,7 @@ Typical Flow - One of the Actors selects an order, now he can see the informatio
 
 Alternate Flow - Depending on the Actor, you can also edit the order information
 
-![](https://docs.google.com/drawings/d/10Q0ZoPxOJlgHYj5TFCRI2YbwCr8wZM9XRiDHsJk1-x4/pub?w=1440&h=1080)
+![](https://docs.google.com/drawings/d/10Q0ZoPxOJlgHYj5TFCRI2YbwCr8wZM9XRiDHsJk1-x4/pub?w=960&h=720)
 
 
 
