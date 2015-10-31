@@ -1,8 +1,8 @@
-# Edit Existing Order
+# Open or Edit Order
 
-### Actors: Broker, Vendor, Returning Customer
+### Actors: Broker, Vendor(s), Returning Customer
 
-This allows the Actors to open and/or edit an order that has already been created
+This allows the actors to open and/or edit an order that has already been created, also includes more advance features for approving and bidding orders
 
-Typical Flow - The user selects an order that has not been approved yet.  From here the user can edit information regarding this order.  
+Typical Flow - One of the actors selects an order, from where he can see the information regarding that particular order. Depending on the actor, he is able to edit the information regarding an order  
 Alternate Flow - 
