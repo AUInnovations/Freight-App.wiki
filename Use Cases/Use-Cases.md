@@ -1,1 +1,1 @@
-Use cases main menu.
+Select a Use Case from the right sidebar.
