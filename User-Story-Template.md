@@ -23,8 +23,9 @@ If specified explicitly, for example they want the logout button in the top righ
 ### Business Rules 
 For example, Date range selector should not exceed today's date.  So and so button should not be clickable until so and so option is selected.
 
+
 ### Questions / Answers
 1. **This is a question and it will be bold**
   1. This is an answer and it will not be bold.  This section will usually not be filled out in the initial write up.
 2. **When a developer has a question while developing, they can post a question in the wiki page related to the use case**
-  1. And then
+  1. And then add the "question" label to the related GitHub issue.  Before a talk/email/meeting/call with the client, we'll be able to sort and pull all those questions to get them all answered.
