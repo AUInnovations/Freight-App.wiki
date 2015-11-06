@@ -1,3 +1,14 @@
+######Table of Contents
+1. [Goal](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#Goal)
+2. [Main Flow](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#Main-Flow)
+3. [Alternate Flows](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#Alternate-Flows)
+4. [Elements Needed](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#Elements-needed)
+5. [Layout of Elements](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#Layout-of-Elements)
+6. [Business Rules](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#Business-Rules)
+7. [Questions / Answers](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#Questions--Answers)
+8. [Copy Paste](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#Hit-Edit-and-Copy-the-Template-Below)
+
+
 ### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/6)
 Short description of the goal of this functionality.  For example, User should be able to open past orders and edit the various information.  Also the link to the related Ticket Link will be placed above.
 
@@ -12,7 +23,7 @@ Describe the main flow using arrows such as, bolding actors in the flow:
 Same as above but for alternate flows.
 
 ---
-### Elements needed on page 
+### Elements Needed
 For Example, need a grid displaying such and such in the columns.  Need button that when pressed does so and so.
 
 ---
@@ -33,6 +44,7 @@ For example, Date range selector should not exceed today's date.  So and so butt
 ---
 
 ## Hit Edit and Copy the Template Below
+
 ---
 ### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/6)
 
