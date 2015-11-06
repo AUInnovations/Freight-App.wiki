@@ -5,6 +5,3 @@
   2. [[Create Order|Create Order]]
   3. [[Open or Edit Order|Open or Edit Order]]
   4. [[View Order History|View Order History]]
-
-
-[[Home|Home]]
