@@ -1,0 +1,30 @@
+### Goal
+Short description of the goal of this functionality.  For example, User should be able to open past orders and edit the various information.
+
+
+### Main Flow
+Describe the main flow using arrows such as, bolding actors in the flow:
+
+**User** double click on order in grid >>> **System** loads the order displaying the various editable information >>> **User** edits information >>> **System** enables save button once it detects changes >>> **User** clicks save >>> **System** saves order and returns User to previous page for order selection. 
+
+
+### Alternate Flows
+Same as above but for alternate flows.
+
+
+### Elements needed on page 
+For Example, need a grid displaying such and such in the columns.  Need button that when pressed does so and so.
+
+
+### Layout of Elements 
+If specified explicitly, for example they want the logout button in the top right or whatever, otherwise the UI design is up to the developers.  If no specifications, still include the title but leave this category blank.
+
+
+### Business Rules 
+For example, Date range selector should not exceed today's date.  So and so button should not be clickable until so and so option is selected.
+
+### Questions / Answers
+1. **This is a question and it will be bold**
+  1. This is an answer and it will not be bold.  This section will usually not be filled out in the initial write up.
+2. **When a developer has a question while developing, they can post a question in the wiki page related to the use case**
+  1. And then
