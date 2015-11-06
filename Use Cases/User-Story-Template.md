@@ -46,6 +46,17 @@ For example, Date range selector should not exceed today's date.  So and so butt
 ## Hit Edit and Copy the Template Below
 
 ---
+######Table of Contents
+1. [Goal](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#goal)
+2. [Main Flow](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#main-flow)
+3. [Alternate Flows](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#alternate-flows)
+4. [Elements Needed](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#elements-needed)
+5. [Layout of Elements](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#layout-of-elements)
+6. [Business Rules](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#business-rules)
+7. [Questions / Answers](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#questions--answers)
+8. [Copy Paste](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#hit-edit-and-copy-the-template-below)
+
+
 ### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/6)
 
 ---
@@ -70,4 +81,3 @@ Step 1 >>> Step 2 >>> Step 3 >>>
   1. Answer
 2. **Question**
   1. Answer
-
