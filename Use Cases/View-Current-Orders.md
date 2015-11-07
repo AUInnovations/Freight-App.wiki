@@ -1,7 +1,7 @@
 # View Current Orders
 
 ######Table of Contents
-1. [Goal](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#goal)
+1. [Goal](https://github.com/AUInnovations/Freight-App/wiki/View-Current-Orders#goal)
 2. [Main Flow](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#main-flow)
 3. [Alternate Flows](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#alternate-flows)
 4. [Elements Needed](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#elements-needed)
