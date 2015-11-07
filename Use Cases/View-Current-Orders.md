@@ -11,7 +11,7 @@
 
 
 ### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/6)
-This section allows the Broker, Vendor, or Returning Customer to view any currently open orders.  
+This section allows the **Broker, Vendor, or Returning Customer** to view any currently open orders.  
 
 ---
 ### Main Flow
@@ -23,14 +23,14 @@ The **user** clicks another link on the menu bar >> Leaves **View Current Order*
 
 ---
 ### Elements Needed
-The user's currently open orders will be displayed on the screen.  Each order will be a button linking that when pushed will allow the user to edit that order. 
+The user's currently open orders will be displayed on the screen.  Each order will be a button that when pushed will allow the user to edit that order. 
 
 ---
 ### Layout of Elements 
 
 ---
 ### Business Rules 
-The **user** must have currently signed in to be able to access this page.  Once an order is completed it will not show up on this page.
+The **user** must be currently signed in to be able to access this page.  Once an order is completed it will not show up on this page.
 
 ---
 ### Questions / Answers
