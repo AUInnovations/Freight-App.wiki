@@ -22,7 +22,7 @@ The **user** clicks on an open order >>> Opens that order to be edited >>> Move 
 The **user** clicks another link on the menu bar >> Leaves **View Current Order**
 
 ---
-### Elements needed
+### Elements Needed
 The user's currently open orders will be displayed on the screen.  Each order will be a button linking that when pushed will allow the user to edit that order. 
 
 ---
