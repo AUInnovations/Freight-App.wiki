@@ -1,12 +1,5 @@
 # Create Order
 
-### Actors: Broker, Vendor, Returning Customer
-
- 
-
-
-
-
 ######Table of Contents
 1. [Goal](https://github.com/AUInnovations/Freight-App/wiki/Create-Order#goal)
 2. [Main Flow](https://github.com/AUInnovations/Freight-App/wiki/Create-Order#main-flow)
@@ -42,6 +35,7 @@ Modules for each of the sections of data fields from top to bottom.
 Client Info
 Locations
 Vehicles
+Submit and Save Buttons
 
 ---
 ### Business Rules 
