@@ -21,26 +21,31 @@ Alternate Flow -
 
 
 ### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/6)
+This allows Brokers, Vendors, and Returning Customers to view their previous orders.
 
 ---
 ### Main Flow
-Step 1 >>> Step 2 >>> Step 3 >>>
+The **user** clicks on a previous order >>> Opens the selected order
 
 ---
 ### Alternate Flows
+The **user** clicks another link on the menu bar >> Leaves **View Order History**
 
 ---
-### Elements needed on page 
+### Elements Needed
+The user's previously completed orders will be displayed on the screen. Each order will be a button that when pushed will allow the user to view that order.
 
 ---
 ### Layout of Elements 
+Same format as **View Current Orders**
 
 ---
 ### Business Rules 
+The **user** must be currently signed in to be able to access this page. These orders will be kept for.
 
 ---
 ### Questions / Answers
-1. **Question**
+1. **How long do orders need to be kept?**
   1. Answer
-2. **Question**
+2. **Are we going to make it filterable.  Selecting specific dates to search for orders?**
   1. Answer
