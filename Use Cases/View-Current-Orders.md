@@ -1,4 +1,4 @@
-# Viewing Current Orders
+# View Current Orders
 
 ######Table of Contents
 1. [Goal](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#goal)
