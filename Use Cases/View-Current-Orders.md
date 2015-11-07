@@ -2,12 +2,12 @@
 
 ######Table of Contents
 1. [Goal](https://github.com/AUInnovations/Freight-App/wiki/View-Current-Orders#goal)
-2. [Main Flow](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#main-flow)
-3. [Alternate Flows](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#alternate-flows)
-4. [Elements Needed](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#elements-needed)
-5. [Layout of Elements](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#layout-of-elements)
-6. [Business Rules](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#business-rules)
-7. [Questions / Answers](https://github.com/AUInnovations/Freight-App/wiki/User-Story-Template#questions--answers)
+2. [Main Flow](https://github.com/AUInnovations/Freight-App/wiki/View-Current-Orders#main-flow)
+3. [Alternate Flows](https://github.com/AUInnovations/Freight-App/wiki/View-Current-Orders#alternate-flows)
+4. [Elements Needed](https://github.com/AUInnovations/Freight-App/wiki/View-Current-Orders#elements-needed)
+5. [Layout of Elements](https://github.com/AUInnovations/Freight-App/wiki/View-Current-Orders#layout-of-elements)
+6. [Business Rules](https://github.com/AUInnovations/Freight-App/wiki/View-Current-Orders#business-rules)
+7. [Questions / Answers](https://github.com/AUInnovations/Freight-App/wiki/View-Current-Orders#questions--answers)
 
 
 ### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/6)
