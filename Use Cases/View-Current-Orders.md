@@ -10,7 +10,7 @@
 7. [Questions / Answers](https://github.com/AUInnovations/Freight-App/wiki/View-Current-Orders#questions--answers)
 
 
-### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/6)
+### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/3)
 This section allows the **Broker, Vendor, or Returning Customer** to view any currently open orders.  
 
 ---
