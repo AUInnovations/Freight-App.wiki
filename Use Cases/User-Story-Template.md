@@ -67,7 +67,7 @@ Step 1 >>> Step 2 >>> Step 3 >>>
 ### Alternate Flows
 
 ---
-### Elements needed on page 
+### Elements Needed
 
 ---
 ### Layout of Elements 
