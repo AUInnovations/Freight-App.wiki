@@ -12,6 +12,7 @@
 
 ### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/1)
 This allows the Broker, Vendor, or Returning Customer to create a new order.  
+
 ---
 ### Main Flow
 1. The **user** enters all required data >>> The **user** selects Save Order >>> The order is saved, but not awaiting.
@@ -20,6 +21,7 @@ This allows the Broker, Vendor, or Returning Customer to create a new order.
 ---
 ### Alternate Flows
 The **user** clicks another link on the menu bar >> Leaves **Create Order**
+
 ---
 ### Elements Needed
 Prompt to ask if data on file is correct
