@@ -10,7 +10,7 @@
 7. [Questions / Answers](https://github.com/AUInnovations/Freight-App/wiki/Create-Order#questions--answers)
 
 
-### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/6)
+### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/1)
 This allows the Broker, Vendor, or Returning Customer to create a new order.  
 ---
 ### Main Flow
