@@ -24,7 +24,7 @@ Alternate Flow - Depending on the Actor, you can also edit the order information
 7. [Questions / Answers](https://github.com/AUInnovations/Freight-App/wiki/Open-or-Edit-Order#questions--answers)
 
 
-### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/6)
+### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/2)
 This allows Brokers, Vendors, and Returning Customers to view their previous orders.
 
 ---
