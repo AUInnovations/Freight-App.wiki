@@ -33,7 +33,7 @@ The **user** clicks on a previous order >>> Opens the selected order
 
 ---
 ### Alternate Flows
-The **user** clicks another link on the menu bar >> Leaves **View Order History**
+The **user** clicks another link on the menu bar >>> Leaves **View Order History**
 
 ---
 ### Elements Needed
