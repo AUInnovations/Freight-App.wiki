@@ -19,22 +19,22 @@ The section allows for customers, to view their current information and edit it.
 
 ---
 ### Elements Needed
-Data fields for customer information.
-Verify if information being changed can be changed
-Save button that verifies if all data is correct, verifies all required data has been entered.
+1. Data fields for customer information.
+2. Verify if information being changed can be changed
+3. Save button that verifies if all data is correct, verifies all required data has been entered.
 
 ---
 ### Layout of Elements 
-Company Name
-Name (First - Last)
-Email
-Phone
-Username
-Address
-City 
-State
-ZIP
-Save Button
+1. Company Name
+2. Name (First - Last)
+3. Email
+4. Phone
+5. Username
+6. Address
+7. City 
+8. State
+9. ZIP
+10. Save Button
 
 ---
 ### Business Rules 
