@@ -15,9 +15,9 @@ This section allows the **Broker, Vendor, or Returning Customer** to view only o
 
 ---
 ### Main Flow
-The **Broker** can see all order types >>> selects the desired type >>> Views that **Order**
-The **Vendor** can choose to bid on orders, view current orders, or view previous orders >>> selects the desired type >>> Move to that **Order**
-The **Returning Customer** can choose to create a new order, view current orders, or view previous orders >>> selects the desired type >>> Move to that **Order**
+The **Broker** can see all order types >>> selects the desired type >>> Views that **Order**.
+The **Vendor** can choose to bid on orders, view current orders, or view previous orders >>> selects the desired type >>> Move to that **Order**.
+The **Returning Customer** can choose to create a new order, view current orders, or view previous orders >>> selects the desired type >>> Move to that **Order**.
 
 ---
 ### Alternate Flows
