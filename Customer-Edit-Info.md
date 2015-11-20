@@ -1,4 +1,4 @@
-# Create Order
+# Customer Edit Info
 
 ######Table of Contents
 1. [Goal](https://github.com/AUInnovations/Freight-App/wiki/Create-Order#goal)
