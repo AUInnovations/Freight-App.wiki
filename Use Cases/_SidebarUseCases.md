@@ -8,5 +8,6 @@
   4. [[View Order History|View Order History]]
 4. [[Page Info|Page Info]]
   1. [[Customer Edit Info|Customer Edit Info]]
-  2. [[Main Page for Logins Info|Main Page for Logins Info]]
-  3. [[Relevant Orders|Relevant Orders]]
+  2. [[Vendor Edit Info|Vendor Edit Info]]
+  3. [[Main Page for Logins Info|Main Page for Logins Info]]
+  4. [[Relevant Orders|Relevant Orders]]
