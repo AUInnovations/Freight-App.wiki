@@ -1,10 +1,10 @@
 # Main Page for Logins
 ######Table of Contents
-1. [Goal](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins#goal)
-2. [Elements Needed](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins#elements-needed)
-3. [Layout of Elements](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins#layout-of-elements)
-4. [Business Rules](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins#business-rules)
-5. [Questions / Answers](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins#questions--answers)
+1. [Goal](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#goal)
+2. [Elements Needed](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#elements-needed)
+3. [Layout of Elements](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#layout-of-elements)
+4. [Business Rules](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#business-rules)
+5. [Questions / Answers](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#questions--answers)
 
 
 ### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/13)
