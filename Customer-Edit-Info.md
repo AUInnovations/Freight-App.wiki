@@ -24,16 +24,6 @@ The section allows for customers, to view their current information and edit it.
 
 ---
 ### Layout of Elements 
-1. Company Name
-2. Name (First - Last)
-3. Email
-4. Phone
-5. Username
-6. Address
-7. City 
-8. State
-9. ZIP
-10. Save Button
 
 ---
 ### Business Rules 
