@@ -14,8 +14,7 @@ The section allows for customers, to view their current information and edit it.
 
 ---
 ### Main Flow
-1. The **user** enters all required data >>> The **user** selects Save Order >>> The order is saved, but not awaiting.
-2. The **user** enters all required data >>> The **user** selects Submit Order >>> All required data verified to be completed >>>  System checks for any data outside tolerances   >>> The order is saved and set to awaiting approval.
+1. The **customer** navigates to the edit information page >>> The **customer** edits the desired information >>> System checks for any data outside tolerances >>> The **customer** presses the save button and the information is updated.
 
 ---
 ### Elements Needed
