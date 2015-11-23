@@ -29,7 +29,7 @@ The **Returning Customer** can choose to create a new order, view their current 
 ### Elements Needed
 Dependent on the user type will display different options.
 
-!todo Need to find out what exact things a Customer has to input when creating an Order.  What information is Visible by a Carrier when bidding on an Order.  Naturally the Broker can see/do everything.
+!todo Need to find out what exact things a Customer has to input when creating an Order.  What information is Visible by a Carrier when bidding on an Order and once they won the Order, what information is visible to them.  Naturally the Broker can see/do everything.
 
 ---
 ### Layout of Elements 
