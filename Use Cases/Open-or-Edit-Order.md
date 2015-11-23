@@ -31,6 +31,8 @@ The user's previously completed orders will be displayed on the screen. Each ord
 ### Business Rules 
 The **user** must be currently signed in to be able to access this page. 
 
+All Edit's done by Vendor / Customer must be approved by Broker. - Need to probably create separate approval functionality for this.
+
 ---
 ### Questions / Answers
 1. **Should the broker have a button regarding accepting/rejecting orders?**
