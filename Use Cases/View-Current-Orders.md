@@ -15,7 +15,7 @@ This section allows the **Broker, Vendor, or Returning Customer** to view any cu
 
 ---
 ### Main Flow
-The **user** clicks on an open order >>> Opens that order to be edited >>> Move to **Edit Order** >>>
+**System** displays grid of current orders >>> The **user** clicks on an open order >>> Opens that order to be viewed/ edited >>> Move to **Open and Edit Order** >>>
 
 ---
 ### Alternate Flows
@@ -23,7 +23,7 @@ The **user** clicks another link on the menu bar >> Leaves **View Current Order*
 
 ---
 ### Elements Needed
-The user's currently open orders will be displayed on the screen.  Each order will be a button that when pushed will allow the user to edit that order. 
+The user's currently open orders will be displayed on the screen in a grid.  Each order will be a button that when pushed will allow the user to edit that order. 
 
 ---
 ### Layout of Elements 
