@@ -36,3 +36,9 @@
   12. Rate Vendors - after Order Complete
   13. **View** and Follow Up on Leads
   14. **Create Quotes**
+
+
+
+5. ##Other features:
+ 1. Copy order / quote / flip address
+ 2. more details on display page
