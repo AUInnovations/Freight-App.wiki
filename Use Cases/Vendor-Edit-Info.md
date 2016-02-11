@@ -18,19 +18,20 @@ The section allows for **Vendors** to view their current information and edit it
 
 ---
 ### Elements Needed
-1. Data fields for vendor information.
-2. Verify if information being changed can be changed
-3. Save button that verifies if all data is correct, verifies all required data has been entered.
+1. Data fields for vendor information is displayed
+2. Vendor has only the ability to add new Driver Names and Phone numbers, all other fields are shown but not editable (leading to the Vendor having to request, over phone, the chance to edit other information
+3. Save button that verifies if all data is correct, verifies all required data has been entered
 
 ---
 ### Layout of Elements 
+1. From current client application, editable buttons are placed on top right side
 
 ---
 ### Business Rules 
-All information that is deleted needs to be given alternative information, cannot delete information.
+A way to monitor all history on each vendor is preferred, this way all changes to a user is visible or be used to monitor accounts and so forth 
 All new information that is provided needs to match the format of that information.  Submit button will verify if all required data has been filled out.
 
 ---
 ### Questions / Answers
-1. **Question**
+1. Should we keep the layout the same as their current application?
   1. Answer
