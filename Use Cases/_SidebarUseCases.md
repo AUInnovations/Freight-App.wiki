@@ -11,3 +11,5 @@
   2. [[Vendor Edit Info|Vendor Edit Info]]
   3. [[Main Page for Logins Info|Main Page for Logins Info]]
   4. [[Relevant Orders|Relevant Orders]]
+5. [[User Roles]]
+  1. [[Admin]]
