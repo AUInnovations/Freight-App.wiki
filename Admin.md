@@ -8,19 +8,15 @@
 ### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/54)
 
 ---
-### Elements Needed
-1. Textfield for both email and password and subsequent "log in" button
-2. A link to "forgot password" page
-3. A link to new customer signup page
-4. A "home" button to return to main application page
-5. Possible company logo displayed on page (whether on top or bottom), as well as links to an "about" or "contact us" page
+### Role Overview
+
 
 ---
-### Layout of Elements 
+### Role Characteristics
 
 ---
-### Business Rules 
-The "log in" button shouldnt be clickable till both textfields have data in them.
+### Privileges and/or Permissions 
+
 
 ---
 ### Questions / Answers
