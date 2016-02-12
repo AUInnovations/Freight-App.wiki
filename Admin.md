@@ -1,10 +1,9 @@
 # Admin
 ######Table of Contents
-1. [Role Overview](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#goal)
-2. [Role Characteristics](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#elements-needed)
-3. [Privileges and/or Permissions](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#layout-of-elements)
-5. [Questions / Answers](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#questions--answers)
-
+1. [Role Overview](https://github.com/AUInnovations/Freight-App/wiki/Admin#role-overview)
+2. [Role Characteristics](https://github.com/AUInnovations/Freight-App/wiki/Admin#role-characteristics)
+3. [Privileges and/or Permissions](https://github.com/AUInnovations/Freight-App/wiki/Admin#privileges-and--or-permissions)
+5. [Questions / Answers](https://github.com/AUInnovations/Freight-App/wiki/Admin#questions--answers)
 
 ### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/54)
 
