@@ -9,7 +9,7 @@
 
 
 ### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/6)
-Short description of the goal of this functionality.  For example, User should be able to open past orders and edit the various information.  Also the link to the related Ticket Link will be placed above.
+Any changes to **Customer** or **Vendor** information that requires validation will be placed in a separate database awaiting approval by a **Broker**.
 
 ---
 ### Main Flow
