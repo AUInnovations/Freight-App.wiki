@@ -24,11 +24,12 @@ The section allows for **Vendors** to view their current information and edit it
 
 ---
 ### Layout of Elements 
-1. From current client application, editable buttons are placed on top right side
+From current client application, editable buttons are placed on top right side
 
 ---
 ### Business Rules 
 A way to monitor all history on each vendor is preferred, this way all changes to a user is visible or be used to monitor accounts and so forth 
+
 All new information that is provided needs to match the format of that information.  Submit button will verify if all required data has been filled out.
 
 ---
