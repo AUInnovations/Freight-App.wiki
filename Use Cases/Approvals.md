@@ -36,9 +36,6 @@ All original validation will apply for any changes being made as well.
 
 ---
 ### Questions / Answers
-1. **This is a question and it will be bold**
-  1. This is an answer and it will not be bold.  This section will usually not be filled out in the initial write up.
-2. **When a developer has a question while developing, they can post a question in the wiki page related to the use case**
-  1. And then add the "question" label to the related GitHub issue.  Before a talk/email/meeting/call with the client, we'll be able to sort and pull all those questions to get them all answered.
-
+1. **Question**
+  1. Answer
 ---
