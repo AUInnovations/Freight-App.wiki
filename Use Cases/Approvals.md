@@ -8,30 +8,23 @@
 7. [Questions / Answers](https://github.com/AUInnovations/Freight-App/wiki/Approvals#questions--answers)
 
 
-### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/6)
+### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/39)
 Any changes to **Customer** or **Vendor** information that requires validation will be placed in a separate database awaiting approval by a **Broker**.  Once the changes are made and awaiting approval, **Brokers** will be notified that there are changes that need to be approved.  If the changes directly affect an open order the **Broker** will make contact with the affected parties to ensure there are no mistakes in the delivery.
 
 ---
 ### Main Flow
-Describe the main flow using arrows such as, bolding actors in the flow:
-
-**User** double click on order in grid >>> **System** loads the order displaying the various editable information >>> **User** edits information >>> **System** enables save button once it detects changes >>> **User** clicks save >>> **System** saves order and returns User to previous page for order selection. 
 
 ---
 ### Alternate Flows
-Same as above but for alternate flows.
 
 ---
 ### Elements Needed
-For Example, need a grid displaying such and such in the columns.  Need button that when pressed does so and so.
 
 ---
 ### Layout of Elements 
-If specified explicitly, for example they want the logout button in the top right or whatever, otherwise the UI design is up to the developers.  If no specifications, still include the title but leave this category blank.
 
 ---
 ### Business Rules 
-For example, Date range selector should not exceed today's date.  So and so button should not be clickable until so and so option is selected.
 
 ---
 ### Questions / Answers
