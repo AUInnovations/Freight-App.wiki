@@ -1,3 +1,5 @@
+#Approvals
+
 ######Table of Contents
 1. [Goal](https://github.com/AUInnovations/Freight-App/wiki/Approvals#goal)
 2. [Main Flow](https://github.com/AUInnovations/Freight-App/wiki/Approvals#main-flow)
@@ -13,18 +15,24 @@ Any changes to **Customer** or **Vendor** information that requires validation w
 
 ---
 ### Main Flow
+User selects edit information option >>> Current input fields become editable >>> User changes information >>> User selects Submit for Approval >>> Validates all required information is present and valid >>> Changes are sent to approval database >>> **Broker** reviews information.
 
 ---
 ### Alternate Flows
 
+
 ---
 ### Elements Needed
+Input fields for the information that requires being changed.  Approval Button.
 
 ---
 ### Layout of Elements 
+Depending on what information needs to be changed, the appropriate form will be displayed with the current information.
+At the bottom of the page will be a submit for approval button.
 
 ---
 ### Business Rules 
+All original validation will apply for any changes being made as well.
 
 ---
 ### Questions / Answers
