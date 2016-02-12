@@ -9,15 +9,15 @@
 
 ---
 ### Role Overview
-The carrier is a user that transports vehicles for customers.
+The customer is the user that requires a carrier to transport their vehicle to a desired location. There is a distinction between one time customers and repeating customers. A one time customer does not plan to utilize the serviced of RCG again, so their role is planned accordingly. One time customers do not require an account to be set up for them.
 
 ---
 ### Role Characteristics
-The abilities of the carrier is to update their information. Not all information can be updated by the carrier and some other information needs to be approved before it is changed. They can also make offers on orders.
+The customer with a user account is able to update some of their information. They are able to request orders and follow up leads. A request has to be made for changes not pertaining to their entered information.
 
 ---
 ### Privileges and/or Permissions 
-Not a large amount of permissions are given to the carrier. All edits that they make must be approved by the broker. Carriers are able to vier the information they previously entered and also to change it. They also are given permission to big on open orders.
+One time customers are able to create a new lead. Only when a customer is a returning then they are able to create a new order. 
 
 ---
 ### Questions / Answers
