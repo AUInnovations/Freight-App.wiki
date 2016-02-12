@@ -19,7 +19,7 @@ The section allows for **Vendors** to view their current information and edit it
 ---
 ### Elements Needed
 1. Data fields for vendor information is displayed
-2. Vendor has only the ability to add new Driver Names and Phone numbers, all other fields are shown but not editable (leading to the Vendor having to request, over phone, the chance to edit other information)
+2. Vendor has only the ability to add new Driver Names and Phone numbers, all other fields are shown but not editable (leading to the Vendor having to request, over phone, the chance to edit other information). Also note, the new contact/phone number will still need to be approved by the Admin
 3. Save button that verifies if all data is correct, verifies all required data has been entered
 
 ---
