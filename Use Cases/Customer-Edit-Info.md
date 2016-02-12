@@ -24,7 +24,7 @@ The section allows for customers, to view their current information and edit it.
 
 ---
 ### Layout of Elements
-Client very keen on keeping design the same as current application, meaning address/phone-number/all contacts are displayed on the first tab (call it "general tab", second tab displays more information regarding customer such billing and so on
+Client very keen on keeping design the same as current application, meaning address/phone-number/all contacts are displayed on the first tab (call it "general tab"), second tab displays more information regarding customer such billing and so on
 
 ---
 ### Business Rules 
