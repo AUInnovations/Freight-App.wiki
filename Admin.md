@@ -1,13 +1,12 @@
 # Admin
 ######Table of Contents
-1. [Goal](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#goal)
-2. [Elements Needed](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#elements-needed)
-3. [Layout of Elements](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#layout-of-elements)
-4. [Business Rules](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#business-rules)
+1. [Role Overview](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#goal)
+2. [Role Characteristics](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#elements-needed)
+3. [Privileges and/or Permissions](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#layout-of-elements)
 5. [Questions / Answers](https://github.com/AUInnovations/Freight-App/wiki/Main-Page-for-Logins-info#questions--answers)
 
 
-### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/13)
+### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/54)
 
 ---
 ### Elements Needed
