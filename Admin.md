@@ -9,18 +9,18 @@
 
 ---
 ### Role Overview
-
+The admin assumes the role of the user that manages the accounts of the system. 
 
 ---
 ### Role Characteristics
-
+The admin assumes all benefits of the broker and thus has the ability to perform all actions that are available to the broker. The admin is able to add/edit/delete both administrators and brokers. Since the admin has the ability to do the actions of the broker, thus the admin is able to add/edit/delete orders, leads and quotes.
 ---
 ### Privileges and/or Permissions 
-
+The business rules page contains critical and private information so only the admin and broker has the ability to view it. The admin is the most powerful user so the admin is able to create more admins, brokers and users. 
 
 ---
 ### Questions / Answers
-1. **Seems like a pretty bare page, so maybe adding a logo or other things to like those mentioned in 5 might not be a bad idea, no?**
+1. **Seems like the admin should be very secure, should special recourses be allocated to imporove/rework admin security?**
   1. Answer
 2. **Question**
   1. Answer
