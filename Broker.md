@@ -10,6 +10,7 @@
 ---
 ### Role Overview
 The broker is the user that works for the brokerage and is in charge of connecting customers to clients.
+
 ---
 ### Role Characteristics
 The abilities of the broker are available to the admin, however the broker is not able to do what the admin does. Brokers are able to view carrier information are able to manage orders, leads and quotes.
