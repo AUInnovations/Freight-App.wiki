@@ -9,19 +9,19 @@
 
 ---
 ### Role Overview
-The broker is the user that works for the brokerage and is in charge of connecting customers to clients.
+The carrier is a user that transports vehicles for customers.
 
 ---
 ### Role Characteristics
-The abilities of the broker are available to the admin, however the broker is not able to do what the admin does. Brokers are able to view carrier information are able to manage orders, leads and quotes.
+The abilities of the carrier is to update their information. Not all information can be updated by the carrier and some other information needs to be approved before it is changed. They can also make offers on orders.
 
 ---
 ### Privileges and/or Permissions 
-Permissions are given to the broker to approve various requested changes. The broker is able to create a new order. The broker is also able to view any currently open orders.
+Not a large amount of permissions are given to the carrier. All edits that they make must be approved by the broker. Carriers are able to vier the information they previously entered and also to change it. They also are given permission to big on open orders.
 
 ---
 ### Questions / Answers
-1. **Is the broker the only one allowed to create a new order?**
-  1. No, this can be done by the carrier and returning customer.
+1. **Question**
+  1. Answer
 2. **Question**
   1. Answer
