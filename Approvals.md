@@ -9,7 +9,7 @@
 
 
 ### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/6)
-Any changes to **Customer** or **Vendor** information that requires validation will be placed in a separate database awaiting approval by a **Broker**.
+Any changes to **Customer** or **Vendor** information that requires validation will be placed in a separate database awaiting approval by a **Broker**.  Once the changes are made and awaiting approval, **Brokers** will be notified that there are changes that need to be approved.  If the changes directly affect an open order the **Broker** will make contact with the affected parties to ensure there are no mistakes in the delivery.
 
 ---
 ### Main Flow
