@@ -14,6 +14,7 @@ The admin assumes the role of the user that manages the accounts of the system.
 ---
 ### Role Characteristics
 The admin assumes all benefits of the broker and thus has the ability to perform all actions that are available to the broker. The admin is able to add/edit/delete both administrators and brokers. Since the admin has the ability to do the actions of the broker, thus the admin is able to add/edit/delete orders, leads and quotes.
+
 ---
 ### Privileges and/or Permissions 
 The business rules page contains critical and private information so only the admin and broker has the ability to view it. The admin is the most powerful user so the admin is able to create more admins, brokers and users. 
