@@ -7,6 +7,7 @@
   3. [[Open or Edit Order|Open or Edit Order]]
   4. [[View Order History|View Order History]]
   5. [[Approvals|Approvals]]
+  6. [[Carrier Signups and Linkage]]
 4. [[Page Info|Page Info]]
   1. [[Customer Edit Info|Customer Edit Info]]
   2. [[Vendor Edit Info|Vendor Edit Info]]
