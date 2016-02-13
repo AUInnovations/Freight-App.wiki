@@ -10,7 +10,7 @@
 
 
 ### Goal - [Ticket Link](https://github.com/AUInnovations/Freight-App/issues/49)
-Any potential Carriers/Vendors is able to sign up for account by filling out basic information regarding themselves. This subsequently creates them a temporary username and password which simply shows them the information they entered upon signing up (its not a full account but a simple one at first). The temporary account only becomes a fixed/full account after the Admin looks at it and approves of it (if admin rejects account username and password are flushed)
+Any potential Carriers/Vendors is able to sign up from scratch to create an account by filling out basic information regarding themselves. This subsequently creates them a temporary username and password which simply shows them the information they entered upon signing up (its not a full account but a simple one at first). The temporary account only becomes a fixed/full account after the Admin looks at it and approves of it (if admin rejects account username and password are flushed)
 
 ---
 ### Main Flow
