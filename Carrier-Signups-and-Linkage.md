@@ -32,7 +32,7 @@ A rather simple layout of all text fields and an asterisk to specify what fields
 
 ---
 ### Questions / Answers
-1. **Issue is stated has having the user send a request to admin to approve of their application, might it not be better for the application to be automatically send to admin after completion?**
+1. **Question**
   1. Answer
 2. **Question**
   1. Answer
